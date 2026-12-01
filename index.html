@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mohd Mubashir Ansari — Content Creator & Developer</title>
 <meta name="description" content="Portfolio of Mohd Mubashir Ansari — content creator, app & game developer from Mumbai. Creating content that connects.">
+<meta property="og:title" content="Mohd Mubashir Ansari — Content Creator & Developer">
+<meta property="og:description" content="Apps, games, online stores and daily story videos — built and shipped from Mumbai. Creating content that connects.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mubashirari1.github.io/mohd-portfolio/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -44,7 +48,26 @@ header{
   padding:18px 0;
 }
 .header-in{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:24px;letter-spacing:-.5px}
+.logo{font-family:'Sora',sans-serif;font-weight:800;font-size:21px;letter-spacing:-.5px;white-space:nowrap}
+.name-line{font-family:'Sora',sans-serif;font-weight:700;font-size:clamp(19px,2.2vw,25px);margin-top:24px;letter-spacing:-.3px}
+.name-line span{color:var(--accent)}
+.socials{display:flex;gap:9px;margin-top:24px;flex-wrap:wrap}
+.socials a{
+  font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:999px;
+  background:var(--card);border:1px solid var(--card-border);
+  box-shadow:0 4px 14px rgba(23,17,13,.05);transition:.25s;
+}
+.socials a:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.card a.visit{color:var(--accent);font-weight:700;font-size:13.5px;display:inline-block;margin-top:14px}
+.card a.visit:hover{text-decoration:underline}
+.wa-form{max-width:520px;margin:30px auto 0;position:relative;display:grid;gap:10px}
+.wa-form input,.wa-form textarea{
+  width:100%;padding:14px 18px;border-radius:14px;border:1px solid rgba(255,255,255,.22);
+  background:rgba(255,255,255,.08);color:#fff;font-family:'Inter',sans-serif;font-size:14.5px;outline:none;
+}
+.wa-form input::placeholder,.wa-form textarea::placeholder{color:#c9b3a6}
+.wa-form input:focus,.wa-form textarea:focus{border-color:var(--accent2)}
+.wa-form textarea{resize:vertical;min-height:84px}
 .logo span{color:var(--accent)}
 nav.pill{
   display:flex;gap:4px;align-items:center;
@@ -222,7 +245,8 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
 @media (max-width:960px){
   .hero{grid-template-columns:1fr;padding-top:128px;text-align:center}
   .sub{margin:0 auto}
-  .hero-btns,.stats{justify-content:center}
+  .hero-btns,.stats,.socials{justify-content:center}
+  .logo{font-size:17px}
   .stage{order:2;margin-top:14px}
   .cards{grid-template-columns:1fr 1fr}
   .about-box{grid-template-columns:1fr}
@@ -239,10 +263,11 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
 
 <header>
   <div class="wrap header-in">
-    <a class="logo" href="#top">MOHD<span>.</span></a>
+    <a class="logo" href="#top">Mohd Mubashir <span>Ansari</span></a>
     <nav class="pill">
       <a href="#top" class="active">Home</a>
       <a href="#work">Work</a>
+      <a href="#services">Services</a>
       <a href="#about">About</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -257,11 +282,18 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
   <div class="hero">
     <div>
       <span class="eyebrow"><i></i> Available for new projects</span>
-      <h1>Creating content that <span class="accent">connects.</span></h1>
-      <p class="sub">I'm Mohd Mubashir Ansari — a content creator and developer from Mumbai. I build apps, games and online stores, and tell stories millions of hearts can feel.</p>
+      <div class="name-line">Hi, I'm <span>Mohd Mubashir Ansari</span> 👋</div>
+      <h1 style="margin-top:14px">Creating content that <span class="accent">connects.</span></h1>
+      <p class="sub">A content creator and developer from Mumbai, India. I build apps, games and online stores — and tell stories that touch hearts, every single day.</p>
       <div class="hero-btns">
         <a class="btn btn-dark" href="#work">View My Work ↓</a>
         <a class="btn btn-light" href="https://wa.me/919137565648?text=Hi%20Mohd%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">💬 WhatsApp Me</a>
+      </div>
+      <div class="socials">
+        <a href="https://instagram.com/khabo.ki.kahani" target="_blank" rel="noopener">📸 Instagram</a>
+        <a href="https://youtube.com/@emaansafar2.0" target="_blank" rel="noopener">▶️ YouTube</a>
+        <a href="https://www.facebook.com/profile.php?id=1417547624782992" target="_blank" rel="noopener">📘 Facebook</a>
+        <a href="https://github.com/mubashirari1" target="_blank" rel="noopener">💻 GitHub</a>
       </div>
       <div class="stats">
         <div class="stat"><b>2</b><small>Online stores live</small></div>
@@ -295,18 +327,21 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
         <h3>Ferit Store</h3>
         <p>A full online shopping store with login, coupons, order tracking and UPI payments — 200+ products live.</p>
         <div class="meta"><span class="live">● LIVE</span><span>E-commerce</span><span>Web + App</span></div>
+        <a class="visit" href="https://ferit-store.onrender.com" target="_blank" rel="noopener">Visit Store →</a>
       </div>
       <div class="card reveal">
         <div class="ico">👜</div>
         <h3>Bag Birds</h3>
         <p>A premium leather store — handbags, backpacks and jackets with a luxury brand feel and full product galleries.</p>
         <div class="meta"><span class="live">● LIVE</span><span>Leather Store</span><span>Branding</span></div>
+        <a class="visit" href="https://bagbirds.onrender.com" target="_blank" rel="noopener">Visit Store →</a>
       </div>
       <div class="card reveal">
         <div class="ico">🎬</div>
         <h3>Khabo Ki Kahani</h3>
         <p>Islamic moral stories posted daily on Instagram, YouTube and Facebook — written, voiced and edited end to end.</p>
         <div class="meta"><span class="live">● DAILY</span><span>Video</span><span>3 Platforms</span></div>
+        <a class="visit" href="https://instagram.com/khabo.ki.kahani" target="_blank" rel="noopener">Watch on Instagram →</a>
       </div>
       <div class="card reveal">
         <div class="ico">🤖</div>
@@ -325,6 +360,37 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
         <h3>Ababil Tasbeeh</h3>
         <p>A prayer companion app — tasbeeh counter, prayer times, full Quran audio, duas and Qibla.</p>
         <div class="meta"><span>Flutter</span><span>Android</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="sec-head reveal">
+      <div class="tag">Services</div>
+      <h2>What I can build for you</h2>
+      <p>Running a restaurant or a shop without a website? I build complete, ready-to-use websites and apps — design, domain and launch, all handled.</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="ico">🌐</div>
+        <h3>Business Websites</h3>
+        <p>Complete website for your restaurant or shop — menu, gallery, reviews, one-tap Call, WhatsApp and Google Maps buttons, with your own domain.</p>
+        <div class="meta"><span>₹32,000 one-time</span><span>4–5 days delivery</span></div>
+        <a class="visit" href="https://wa.me/919137565648?text=Hi%20Mohd%2C%20I%20want%20a%20website%20for%20my%20business" target="_blank" rel="noopener">Get Your Website →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico">📱</div>
+        <h3>Apps &amp; Games</h3>
+        <p>Android apps and Unity games built end to end — from the first screen to a working build on your phone.</p>
+        <div class="meta"><span>Android</span><span>Unity</span><span>Flutter</span></div>
+        <a class="visit" href="https://wa.me/919137565648?text=Hi%20Mohd%2C%20I%20want%20an%20app%20built" target="_blank" rel="noopener">Discuss Your App →</a>
+      </div>
+      <div class="card reveal">
+        <div class="ico">🎥</div>
+        <h3>Video Content</h3>
+        <p>Shorts, reels and story videos with voiceover, captions and SEO — the same craft behind my daily channels.</p>
+        <div class="meta"><span>Reels</span><span>Shorts</span><span>Voiceover</span></div>
+        <a class="visit" href="https://wa.me/919137565648?text=Hi%20Mohd%2C%20I%20want%20videos%20for%20my%20brand" target="_blank" rel="noopener">Order Videos →</a>
       </div>
     </div>
   </section>
@@ -352,6 +418,11 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
         <a class="btn btn-wa" href="https://wa.me/919137565648?text=Hi%20Mohd%2C%20I%20saw%20your%20portfolio" target="_blank" rel="noopener">💬 Chat on WhatsApp</a>
         <a class="btn btn-mail" href="mailto:feritstore@gmail.com">✉️ feritstore@gmail.com</a>
       </div>
+      <div class="wa-form">
+        <input id="cfName" type="text" placeholder="Your name" autocomplete="name">
+        <textarea id="cfMsg" placeholder="What do you want to build?"></textarea>
+        <button class="btn btn-wa" id="cfSend" type="button" style="justify-content:center">Send on WhatsApp →</button>
+      </div>
     </div>
   </section>
 </main>
@@ -368,6 +439,15 @@ footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:13.5px
     root.setAttribute('data-theme',dark?'dark':'light');
     tg.textContent=dark?'☀️':'🌙';
   });
+
+  /* contact form -> WhatsApp */
+  var cfSend=document.getElementById('cfSend');
+  if(cfSend){ cfSend.addEventListener('click',function(){
+    var n=(document.getElementById('cfName').value||'').trim();
+    var m=(document.getElementById('cfMsg').value||'').trim();
+    var text='Hi Mohd, I saw your portfolio.'+(n?' My name is '+n+'.':'')+(m?' '+m:'');
+    window.open('https://wa.me/919137565648?text='+encodeURIComponent(text),'_blank');
+  }); }
 
   /* reveal on scroll */
   var io=new IntersectionObserver(function(es){
